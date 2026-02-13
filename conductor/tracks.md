@@ -6,3 +6,8 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 - [~] **Track: Build the core functionality for the Lumo application and the shared component library, including a basic data grid with filtering and sorting capabilities, and the necessary infrastructure for theming and documentation.**
       *Link: [./tracks/lumo-core_20260213/](./tracks/lumo-core_20260213/)*
+
+---
+
+- [ ] **Track: Under page 2 add a devextreme grid and pie chart as example of devextreme components working in the system**
+*Link: [./tracks/devextreme-example_20260213/](./tracks/devextreme-example_20260213/)*
