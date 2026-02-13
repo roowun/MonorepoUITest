@@ -2,7 +2,7 @@
 
 ## Phase 1: Navigation and Page Setup
 
-- [ ] **Task: Add "Examples" Link to Main Navigation**
+- [~] **Task: Add "Examples" Link to Main Navigation**
     - [ ] **Write Tests:** Create a test to verify the "Examples" link is present in the navigation and navigates correctly to the new page.
     - [ ] **Implement:** Add a new link labeled "Examples" in the Lumo application's main navigation bar.
 - [ ] **Task: Create "Examples" Page**

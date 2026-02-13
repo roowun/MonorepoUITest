@@ -23,4 +23,13 @@ describe('App', () => {
       getAllByText(new RegExp('Welcome @org/lumo', 'gi')).length > 0
     ).toBeTruthy();
   });
+
+  it('should have a link to the examples page', () => {
+    const { getByText } = render(
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
+    );
+    expect(getByText('Examples')).toBeTruthy();
+  });
 });

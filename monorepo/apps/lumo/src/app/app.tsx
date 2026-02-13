@@ -21,6 +21,9 @@ export function App() {
           <li>
             <Link to="/page-2">Page 2</Link>
           </li>
+          <li>
+            <Link to="/examples">Examples</Link>
+          </li>
         </ul>
       </div>
       <Routes>
@@ -38,6 +41,14 @@ export function App() {
           element={
             <div>
               <Link to="/">Click here to go back to root page.</Link>
+            </div>
+          }
+        />
+        <Route
+          path="/examples"
+          element={
+            <div>
+              This is the examples page.
             </div>
           }
         />
