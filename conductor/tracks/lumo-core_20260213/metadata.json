@@ -1,0 +1,8 @@
+{
+  "track_id": "lumo-core_20260213",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-02-13T15:21:00Z",
+  "updated_at": "2026-02-13T15:21:00Z",
+  "description": "Build the core functionality for the Lumo application and the shared component library, including a basic data grid with filtering and sorting capabilities, and the necessary infrastructure for theming and documentation."
+}
