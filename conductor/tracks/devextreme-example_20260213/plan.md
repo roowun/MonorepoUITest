@@ -5,10 +5,10 @@
 - [x] **Task: Add "Examples" Link to Main Navigation**
     - [x] **Write Tests:** Create a test to verify the "Examples" link is present in the navigation and navigates correctly to the new page.
     - [x] **Implement:** Add a new link labeled "Examples" in the Lumo application's main navigation bar.
-- [~] **Task: Create "Examples" Page**
-    - [ ] **Write Tests:** Create a test to verify that the "Examples" page loads successfully and has a basic structure.
-    - [ ] **Implement:** Create a new route and a corresponding component for the "Examples" page.
-- [ ] **Task: Conductor - User Manual Verification 'Phase 1: Navigation and Page Setup' (Protocol in workflow.md)**
+- [x] **Task: Create "Examples" Page**
+    - [x] **Write Tests:** Create a test to verify that the "Examples" page loads successfully and has a basic structure.
+    - [x] **Implement:** Create a new route and a corresponding component for the "Examples" page.
+- [ ] **Task: Conductor - User Manual Verification 'Phase 1: Navigation and Page Setup' (Protocol in workflow.md) [checkpoint: 6591618]**
 
 ## Phase 2: DevExtreme Component Integration and Layout
 
