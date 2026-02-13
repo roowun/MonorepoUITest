@@ -5,8 +5,6 @@ import ExamplesPage from './examples';
 export function App() {
   return (
     <div>
-      <NxWelcome title="@org/lumo" />
-
       {/* START: routes */}
       {/* These routes and navigation have been generated for you */}
       {/* Feel free to move and update them to fit your needs */}
@@ -30,10 +28,13 @@ export function App() {
         <Route
           path="/"
           element={
-            <div>
-              This is the generated root route.{' '}
-              <Link to="/page-2">Click here for page 2.</Link>
-            </div>
+            <>
+              <NxWelcome title="@org/lumo" />
+              <div>
+                This is the generated root route.{' '}
+                <Link to="/page-2">Click here for page 2.</Link>
+              </div>
+            </>
           }
         />
         <Route

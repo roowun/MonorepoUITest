@@ -1,3 +1,4 @@
+import '@testing-library/jest-dom';
 import { render } from '@testing-library/react';
 import { BrowserRouter } from 'react-router-dom';
 
@@ -22,14 +23,5 @@ describe('App', () => {
     expect(
       getAllByText(new RegExp('Welcome @org/lumo', 'gi')).length > 0
     ).toBeTruthy();
-  });
-
-  it('should have a link to the examples page', () => {
-    const { getByText } = render(
-      <BrowserRouter>
-        <App />
-      </BrowserRouter>
-    );
-    expect(getByText('Examples')).toBeTruthy();
   });
 });

@@ -21,6 +21,7 @@
     "@swc/core": "1.15.8",
     "@swc/helpers": "0.5.18",
     "@testing-library/dom": "10.4.0",
+    "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "16.3.0",
     "@types/node": "20.19.9",
     "@types/react": "^19.0.0",
@@ -53,6 +54,8 @@
     "apps/*"
   ],
   "dependencies": {
+    "devextreme": "25.2.4",
+    "devextreme-react": "25.2.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "6.30.3"

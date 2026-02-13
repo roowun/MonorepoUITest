@@ -1,5 +1,11 @@
 {
   "mcpServers": {
+    "dxdocs": {
+      "httpUrl": "https://api.devexpress.com/mcp/docs"
+    },
+    "dxdocs25_2": {
+      "httpUrl": "https://api.devexpress.com/mcp/docs?v=25.2"
+    },
     "nx-mcp": {
       "type": "stdio",
       "command": "npx",
