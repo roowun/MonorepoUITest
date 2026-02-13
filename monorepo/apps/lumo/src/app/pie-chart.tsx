@@ -18,13 +18,21 @@ interface PieChartProps {
     coal: number;
     nuclear: number;
   }[];
+  onDataChange?: (newData: any[]) => void; // Added onDataChange prop
 }
 
-export function PieChartComponent({ data }: PieChartProps) {
+export function PieChartComponent({ data, onDataChange }: PieChartProps) {
   const customizeTooltip = (arg: any) => {
     return {
       text: `${arg.argumentText}<br/>${arg.valueText}`,
     };
+  };
+
+  const onPointClick = (e: any) => {
+    // This is where we would typically handle interaction (e.g., click)
+    // and trigger onDataChange to update other components.
+    // For now, it's a placeholder.
+    // e.target.isSelected()
   };
 
   return (
@@ -33,6 +41,7 @@ export function PieChartComponent({ data }: PieChartProps) {
       dataSource={data}
       palette="Violet"
       title="Energy Structure"
+      onPointClick={onPointClick} // Added onPointClick
     >
       <Series argumentField="country" valueField="oil">
         <Label visible={true}>
@@ -43,6 +52,7 @@ export function PieChartComponent({ data }: PieChartProps) {
       <Tooltip enabled={true} customizeTooltip={customizeTooltip}>
         <Format type="percent" />
       </Tooltip>
+      <Legend visible={true} /> {/* Added Legend for better understanding */}
     </PieChart>
   );
 }
