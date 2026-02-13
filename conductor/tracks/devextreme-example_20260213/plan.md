@@ -27,7 +27,7 @@
 
 ## Phase 3: Dynamic Updates and Theming
 
-- [ ] **Task: Implement Dynamic Updates**
+- [~] **Task: Implement Dynamic Updates**
     - [ ] **Write Tests:** Create integration tests to verify that filtering/sorting in the Data Grid updates the Pie Chart, and vice-versa (e.g., clicking a pie segment updates the grid).
     - [ ] **Implement:** Implement logic to ensure dynamic updates between the Data Grid and Pie Chart based on user interactions.
 - [ ] **Task: Apply Fluent UI Sass Theming**
