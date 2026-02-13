@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-- [ ] **Track: Build the core functionality for the Lumo application and the shared component library, including a basic data grid with filtering and sorting capabilities, and the necessary infrastructure for theming and documentation.**
+- [~] **Track: Build the core functionality for the Lumo application and the shared component library, including a basic data grid with filtering and sorting capabilities, and the necessary infrastructure for theming and documentation.**
       *Link: [./tracks/lumo-core_20260213/](./tracks/lumo-core_20260213/)*
