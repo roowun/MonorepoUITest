@@ -1,6 +1,6 @@
 import NxWelcome from './nx-welcome';
-
 import { Route, Routes, Link } from 'react-router-dom';
+import ExamplesPage from './examples';
 
 export function App() {
   return (
@@ -46,11 +46,7 @@ export function App() {
         />
         <Route
           path="/examples"
-          element={
-            <div>
-              This is the examples page.
-            </div>
-          }
+          element={<ExamplesPage />}
         />
       </Routes>
       {/* END: routes */}
