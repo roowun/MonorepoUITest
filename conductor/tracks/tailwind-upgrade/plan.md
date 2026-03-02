@@ -8,7 +8,7 @@
     - [ ] **Implement:** Create a backup of all existing Tailwind CSS configuration files (e.g., `tailwind.config.js`, `postcss.config.js`).
 - [ ] **Task: Conductor - User Manual Verification 'Phase 1: Planning and Setup' (Protocol in workflow.md)**
 
-## Phase 2: Upgrade and Initial Testing
+## Phase 2: Upgrade and Initial Testing [checkpoint: 2ee929f]
 
 - [x] **Task: Upgrade Tailwind CSS Package**
     - [ ] **Implement:** Update the Tailwind CSS npm package to the latest version.
