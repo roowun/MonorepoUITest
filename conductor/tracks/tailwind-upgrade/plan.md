@@ -18,7 +18,7 @@
     - [ ] **Implement:** Execute the application's build process and run existing unit/integration tests to catch immediate regressions.
 - [ ] **Task: Conductor - User Manual Verification 'Phase 2: Upgrade and Initial Testing' (Protocol in workflow.md)**
 
-## Phase 3: Visual Regression and Refactoring
+## Phase 3: Visual Regression and Refactoring [checkpoint: ca3c44d]
 
 - [x] **Task: Conduct Visual Regression Testing**
     - [ ] **Test:** Manually or automatically verify all major UI components to ensure no visual regressions have occurred.
